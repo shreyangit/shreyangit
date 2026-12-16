@@ -1,24 +1,21 @@
-<br><br><br><br>
+# Shreyan Narula
 
-<h1 align="center">Shreyan Narula</h1>
+Mathematics and Computing at IIT Roorkee. I build products and ship them to real users.
 
-<p align="center">
-  <em>Software Architect</em>
-</p>
+**[Curfew](https://curfewgame.com)**: a multiplayer horror game. 21,600+ players in 173 countries, live on the App Store, Google Play and Microsoft Store.
 
-<br><br>
+**[Nylo](https://app.heynylo.com)**: an AI second memory on WhatsApp and Instagram. 1,333 users, 13,600+ things saved.
 
-<div align="center">
-  <p>I build high-performance, edge-deployed architectures and mathematically sound platforms.</p>
-  <p>No boilerplate. No generic templates. Just flawless execution.</p>
-</div>
+**[GetHiredinX](https://gethiredinx.com)**: built from scratch as its only engineer. 1,298 users and 71 paying members.
 
-<br><br><br>
+**[Caught You Slacking](https://caughtyouslacking.com)**: a Mac app in your notch, where a friend keeps you focused.
 
-<div align="center">
-  <a href="https://shreyannarula.com"><b>Portfolio</b></a> &nbsp;&nbsp;&middot;&nbsp;&nbsp; 
-  <a href="mailto:hi@shreyannarula.com"><b>hi@shreyannarula.com</b></a> &nbsp;&nbsp;&middot;&nbsp;&nbsp; 
-  <a href="https://linkedin.com/in/shreyannarula"><b>LinkedIn</b></a>
-</div>
+<br>
 
-<br><br><br><br>
+TypeScript · Swift · Python · Next.js · Cloudflare Workers · WebRTC · PostgreSQL
+
+JEE Advanced AIR 1501 · JEE Main AIR 752
+
+<br>
+
+[Resume](https://shreyannarula.com/resume.pdf) · [shreyanbuilds.com](https://shreyanbuilds.com) · [LinkedIn](https://linkedin.com/in/shreyannarula) · [Email](mailto:shreyan.s.narula@gmail.com)
